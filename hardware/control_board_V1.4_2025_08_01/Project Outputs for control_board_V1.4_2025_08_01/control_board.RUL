@@ -1,0 +1,5 @@
+DRC Rules Export File for PCB: C:\Users\DWY\Desktop\手持激光焊接器\hardware\control_board_V1.4_2025_08_01\control_board.PcbDoc
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=8.00

@@ -1,0 +1,32 @@
+SET PATH=D:\Keil_v5\ARM\ARMCC\Bin;D:\VMware 16\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Bandizip\;C:\Program Files\dotnet\;D:\Anaconda3;D:\Anaconda3\Scripts;D:\Anaconda3\Library\bin;C:\Program Files\Git\cmd;D:\MinGW\mingw64\bin;;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\DWY\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;D:\texlive\2023\bin\windows
+SET CPU_TYPE=STM32F405RGTx
+SET CPU_VENDOR=STMicroelectronics
+SET UV2_TARGET=LASER_CLEAN
+SET CPU_CLOCK=0x00B71B00
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\main.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_it.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\system_stm32f4xx.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\led.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\key.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\timer.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\usart2.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\usart3.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\esp8266_common.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\galvanometer.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\esp_data_process.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\laser.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stmflash.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\delay.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\sys.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\usart.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmAsm" --Via "..\obj\startup_stm32f40_41xxx._ia"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\misc.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_gpio.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_rcc.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_syscfg.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_tim.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_usart.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_exti.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\obj\stm32f4xx_flash.__i"
+"D:\Keil_v5\ARM\ARMCC\Bin\ArmLink" --Via "..\OBJ\LASER_CLEAN.lnp"
+"D:\Keil_v5\ARM\ARMCC\Bin\fromelf.exe" "..\OBJ\LASER_CLEAN.axf" --i32combined --output "..\OBJ\LASER_CLEAN.hex"

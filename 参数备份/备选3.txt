@@ -1,0 +1,4 @@
+frq:100
+pulse:100
+speed:9
+power:90

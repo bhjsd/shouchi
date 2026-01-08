@@ -1,0 +1,4 @@
+frq:400
+pulse:150
+speed:20
+power:50

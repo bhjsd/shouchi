@@ -1,0 +1,4 @@
+frq:200
+pulse:400
+speed:6
+power:90

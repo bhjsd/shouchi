@@ -1,0 +1,4 @@
+frq:600
+pulse:80
+speed:12
+power:70
